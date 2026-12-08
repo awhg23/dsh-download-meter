@@ -1,0 +1,46 @@
+{
+  "name": "@local/dsh-download-meter",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "A Claude-style download progress bar for the DeepSeek Harness chat flow, with real byte progress.",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "download",
+    "progress-bar"
+  ],
+  "scripts": {
+    "test": "node test/detect.test.mjs && node test/flow.test.mjs && node test/host.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "test",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

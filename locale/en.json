@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download meter",
+    "description": "Shows a slim, indeterminate Claude-style progress bar under the composer while a task downloads a file, repository, image, model, or package, and marks how the download ended."
+  }
+}
